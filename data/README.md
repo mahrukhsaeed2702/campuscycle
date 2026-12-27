@@ -11,14 +11,14 @@ Source: [Bike Sharing Demand, Kaggle](https://www.kaggle.com/c/bike-sharing-dema
 
 Raw files are not committed to Git. Check the competition rules before sharing any data.
 
-## Expected columns
+## Columns
 
-To be confirmed against the downloaded files in step 2.
+Confirmed against the downloaded files. Cleaning decisions are in [CLEANING.md](CLEANING.md).
 
 | Column | Meaning |
 | --- | --- |
 | `datetime` | Hourly timestamp |
-| `season` | 1 spring, 2 summer, 3 fall, 4 winter |
+| `season` | 1 Jan-Mar, 2 Apr-Jun, 3 Jul-Sep, 4 Oct-Dec |
 | `holiday` | 1 if the day is a holiday |
 | `workingday` | 1 if neither weekend nor holiday |
 | `weather` | 1 clear to 4 heavy rain or snow |
