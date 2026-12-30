@@ -1,6 +1,11 @@
-pandas>=2.2
-numpy>=1.26
+# Everything for local development. The deployed API uses backend/requirements.txt only.
+-r backend/requirements.txt
+
+# Notebooks and charts
 matplotlib>=3.8
 seaborn>=0.13
-scikit-learn>=1.4
 jupyter
+
+# Tests
+pytest
+httpx
