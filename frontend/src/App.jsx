@@ -1,14 +1,20 @@
 import { Navigate, NavLink, Route, Routes } from "react-router-dom";
 import ServerGate from "./components/ServerGate.jsx";
 import About from "./pages/About.jsx";
+import Assistant from "./pages/Assistant.jsx";
 import Explore from "./pages/Explore.jsx";
+import Findings from "./pages/Findings.jsx";
+import Overview from "./pages/Overview.jsx";
 import Predictions from "./pages/Predictions.jsx";
 
 // To add a page: import it above and add one line here.
 // The first page in the list is the home page.
 const PAGES = [
+  { path: "/overview", name: "Overview", element: <Overview /> },
   { path: "/explore", name: "Explore", element: <Explore /> },
+  { path: "/findings", name: "Findings", element: <Findings /> },
   { path: "/predictions", name: "Predictions", element: <Predictions /> },
+  { path: "/assistant", name: "Assistant", element: <Assistant /> },
   { path: "/about", name: "About", element: <About /> },
 ];
 

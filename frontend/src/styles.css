@@ -114,8 +114,36 @@ table { border-collapse: collapse; }
 .legend-text { color: var(--ink); font-size: 0.94rem; }
 .recharts-surface:focus { outline: none; }
 
+/* Overview and findings */
+.lead { font-size: 1.2rem; max-width: 62ch; }
+.findings { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; }
+.findings li { border-top: 3px solid var(--lane); padding-top: 12px; }
+.findings strong { display: block; font-size: 1.35rem; line-height: 1.25; margin-bottom: 4px; }
+.links { padding-left: 20px; }
+.links li { margin-bottom: 8px; }
+.figures { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 24px; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: contain; object-position: left top; }
+figcaption { margin-top: 12px; max-width: 60ch; }
+
+/* Assistant */
+.chat { max-width: 760px; }
+.examples { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 32px; }
+.examples button { text-align: left; font-weight: 500; }
+.chat article { margin-top: 40px; }
+.question { border-left: 6px solid var(--lane); padding-left: 16px; margin-bottom: 16px; }
+.cite { display: inline-block; min-width: 22px; padding: 1px 5px 0; margin: 0 2px; border-radius: 4px; background: #dcebe4;
+  color: var(--lane-dark); font-size: 0.8rem; font-weight: 700; line-height: 1.4; text-align: center; text-decoration: none; }
+a.cite:hover { background: var(--signal); }
+.sources h3 { margin: 24px 0 4px; font-size: 1rem; }
+.sources details { border-bottom: 1px solid var(--rule); padding: 9px 0 7px; }
+.sources summary { cursor: pointer; }
+.sources blockquote { margin: 12px 0; padding-left: 16px; border-left: 2px solid var(--rule); white-space: pre-line; overflow-wrap: anywhere; }
+.ask { display: flex; gap: 12px; margin: 40px 0 12px; }
+.ask input { height: 48px; }
+
 @media (max-width: 860px) {
-  .pair, .split { grid-template-columns: 1fr; }
+  .pair, .split, .figures, .findings { grid-template-columns: 1fr; }
   .scenario { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 520px) {
