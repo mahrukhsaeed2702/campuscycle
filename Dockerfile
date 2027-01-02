@@ -15,6 +15,8 @@ RUN pip install --no-cache-dir -r backend/requirements.txt
 
 # Only what the API needs. Notebooks, raw data and .env are not copied.
 COPY data/processed/bikes_clean.csv data/processed/bikes_clean.csv
+COPY data/CLEANING.md data/CLEANING.md
+COPY knowledge knowledge
 COPY pipeline pipeline
 COPY ml ml
 COPY backend backend

@@ -15,6 +15,7 @@ from pydantic import BaseModel, Field, field_validator
 
 from backend import data
 from backend.predict import model_report, predict
+from backend.rag import ask
 
 app = FastAPI(title="CampusCycle API", version="1.0")
 
@@ -147,3 +148,15 @@ def post_simulate(body: SimulationInput):
 def get_model():
     """How the model was tested and how accurate it was."""
     return model_report()
+
+
+# ---------- Knowledge assistant ----------
+
+class Question(BaseModel):
+    question: str = Field(min_length=3, max_length=300)
+
+
+@app.post("/api/ask")
+def post_ask(body: Question):
+    """Answer a question from the knowledge base, with sources."""
+    return ask(body.question.strip())
