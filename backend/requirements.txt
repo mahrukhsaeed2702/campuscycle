@@ -1,6 +1,16 @@
 # Only what the running API needs
 fastapi>=0.115
 uvicorn>=0.30
+python-dotenv>=1.0  # lets uvicorn read the .env file
 pandas>=2.2
 numpy>=1.26
 scikit-learn>=1.4
+
+# Knowledge assistant
+langchain-community>=0.4
+langchain-text-splitters>=1.0
+langchain-openai>=1.0
+faiss-cpu>=1.12
+rank_bm25>=0.2.2
+wordllama>=0.4
+tokenizers<1  # wordllama does not work with version 1 yet
